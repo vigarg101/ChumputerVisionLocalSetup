@@ -17,7 +17,7 @@ To get started:
      C:.
       │   .loaded_stamp
       │   chumputer_bundle.tar
-      │   run_chumputer.bat
+      │   run_chumputer.sh
       │   chumputer_user_guide.pdf
       │
       └───opt
